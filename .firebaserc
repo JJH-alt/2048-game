@@ -1,0 +1,15 @@
+{
+  "projects": {
+    "default": "project-6588181883288519304"
+  },
+  "targets": {
+    "project-6588181883288519304": {
+      "hosting": {
+        "main-site": [
+          "JJH-game2048"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}

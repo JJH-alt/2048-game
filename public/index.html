@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2048 Game</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div id="main">
+        <div id="myHeader">
+            <div id="firstRow">
+                <div id="gameTitle">2048</div>
+                <div id="scoreContainer">
+                    <div id="scoreBoard">
+                        <span class="text">SCORE</span><br>
+                        <span class="scores">0</span>
+                    </div>
+                    <div id="bestscoreBoard">
+                        <span class="text">BEST</span><br>
+                        <span class="scores">0</span>
+                    </div>
+                </div>
+            </div>
+            <div id="secondRow">
+                <div id="secondRowText">2048까지 도전하세요!</div>
+                <button id="theme-toggle-btn">color</button>
+                <div id="secondRowNewGame">New Game</div>
+            </div>
+        </div>
+
+        <div id="board"></div>
+    </div>
+    <script src="./script.js"></script>
+</body>
+</html>
